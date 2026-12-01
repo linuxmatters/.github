@@ -19,8 +19,8 @@ We are [Linux Matters](https://linuxmatters.sh), experienced Open Source profess
 We publish a new podcast episode every two weeks; here are some recent episodes:
 
 
-- [Scratching Your Own Itch](https://linuxmatters.sh/95/) (5 days ago)
-- [A pocket full of Pi](https://linuxmatters.sh/94/) (2 weeks ago)
+- [Scratching Your Own Itch](https://linuxmatters.sh/95/) (6 days ago)
+- [A pocket full of Pi](https://linuxmatters.sh/94/) (3 weeks ago)
 - [Flatpak Stats vs. Snap Stats](https://linuxmatters.sh/93/) (1 month ago)
 - [Shonky WonKey Donkey](https://linuxmatters.sh/92/) (1 month ago)
 - [Old man hands](https://linuxmatters.sh/91/) (2 months ago)

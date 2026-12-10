@@ -19,9 +19,9 @@ We are [Linux Matters](https://linuxmatters.sh), experienced Open Source profess
 We publish a new podcast episode every two weeks; here are some recent episodes:
 
 
-- [The best terminal web browser](https://linuxmatters.sh/96/) (1 day ago)
+- [The best terminal web browser](https://linuxmatters.sh/96/) (2 days ago)
 - [Scratching Your Own Itch](https://linuxmatters.sh/95/) (2 weeks ago)
-- [A pocket full of Pi](https://linuxmatters.sh/94/) (4 weeks ago)
+- [A pocket full of Pi](https://linuxmatters.sh/94/) (1 month ago)
 - [Flatpak Stats vs. Snap Stats](https://linuxmatters.sh/93/) (1 month ago)
 - [Shonky WonKey Donkey](https://linuxmatters.sh/92/) (1 month ago)
 

@@ -19,11 +19,11 @@ We are [Linux Matters](https://linuxmatters.sh), experienced Open Source profess
 We publish a new podcast episode every two weeks; here are some recent episodes:
 
 
+- [Sitting under an Open Canopy](https://linuxmatters.sh/97/) (today)
 - [The best terminal web browser](https://linuxmatters.sh/96/) (2 weeks ago)
 - [Scratching Your Own Itch](https://linuxmatters.sh/95/) (4 weeks ago)
 - [A pocket full of Pi](https://linuxmatters.sh/94/) (1 month ago)
 - [Flatpak Stats vs. Snap Stats](https://linuxmatters.sh/93/) (1 month ago)
-- [Shonky WonKey Donkey](https://linuxmatters.sh/92/) (2 months ago)
 
 ### Community
 
